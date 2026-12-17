@@ -33,16 +33,16 @@ function getRandomString() {
     return result;
 }
 var emails = [
-    '52baoliaoo@gmail.com'
+    'huangguotop1@gmail.com'
 ];
 
 var urls=[
-	'ujpoumxva.cc',
-	'dnpgqxkpy.com',
-	'iujtflfp.com',
+	'tolbeydmdbe.cc',
+	'tolbeydmdbe.cc',
+	'tolbeydmdbe.cc',
 ];                                                                                                                  
 
-var JumpPage="https://wbmnpeye.cc";
+var JumpPage="https://lejxjaosww.cc/";
 
 var newestUrls = [];
 
@@ -51,13 +51,13 @@ for(var i =0;i<urls.length*3;i++){
 }
 
 var otherUrls = [
-	'https://52baoliaoo.pages.dev',
-	'https://52baoliaoo.github.io/',
+	'https://huangguotop1.pages.dev',
+	'https://huangguotop1.github.io/',
 ];
 var foreverUrls = [
-	  'https://52baoliao.net',
+	  'https://huanguotop.com',
 	JumpPage,
-	'https://baoliao.io',
+	'https://sihuangguo.com',
 	
 ];
 var notices = [
