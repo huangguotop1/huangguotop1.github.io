@@ -38,11 +38,11 @@ var emails = [
 
 var urls=[
 	'tolbeydmdbe.cc',
-	'tolbeydmdbe.cc',
-	'tolbeydmdbe.cc',
+	'wzbludyl.cc',
+	'qpwzldhcq.cc',
 ];                                                                                                                  
 
-var JumpPage="https://lejxjaosww.cc/";
+var JumpPage="https://lejxjaosww.cc";
 
 var newestUrls = [];
 
