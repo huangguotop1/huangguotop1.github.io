@@ -55,7 +55,7 @@ var otherUrls = [
 	'https://huangguotop1.github.io/',
 ];
 var foreverUrls = [
-	  'https://huanguotop.com',
+	  'https://huangguotop.com',
 	JumpPage,
 	'https://sihuangguo.com',
 	
